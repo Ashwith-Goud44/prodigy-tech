@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(
+        135deg,
+        #00c6ff,
+        #0072ff
+    );
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+}
+
+.weather-card{
+    backdrop-filter:blur(20px);
+    background:
+    rgba(255,255,255,.15);
+
+    border:1px solid rgba(255,255,255,.3);
+
+    padding:30px;
+    border-radius:25px;
+    color:white;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.search-section{
+    display:flex;
+    gap:10px;
+}
+
+input{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+    border-radius:12px;
+    padding:12px 20px;
+}
+
+#searchBtn{
+    background:#ffffff;
+}
+
+#locationBtn{
+    margin-top:15px;
+    width:100%;
+}
+
+.unit-toggle{
+    display:flex;
+    justify-content:center;
+    margin:20px 0;
+    gap:10px;
+}
+
+.unit-toggle button{
+    width:60px;
+}
+
+.active{
+    background:#ff9800;
+    color:white;
+}
+
+.temperature{
+    font-size:4rem;
+    font-weight:700;
+}
+
+#weatherInfo{
+    text-align:center;
+}
+
+.weather-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    margin-top:25px;
+}
+
+.item{
+    background:
+    rgba(255,255,255,.1);
+
+    padding:15px;
+    border-radius:15px;
+}
+
+.loader{
+    width:50px;
+    height:50px;
+    border:5px solid white;
+    border-top:5px solid transparent;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+    margin:20px auto;
+}
+
+.hidden{
+    display:none;
+}
+
+.history{
+    margin-top:25px;
+}
+
+.history ul{
+    list-style:none;
+}
+
+.history li{
+    cursor:pointer;
+    padding:8px;
+    border-bottom:
+    1px solid rgba(255,255,255,.2);
+}
+
+@keyframes spin{
+    to{
+        transform:rotate(360deg);
+    }
+}
